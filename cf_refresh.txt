@@ -35,9 +35,17 @@ https://raw.githubusercontent.com/Aaron91520/secure/refs/heads/qx/CM_cf-for-qx.t
 # mia优选
 #https://bestcf.pages.dev/xinyitang3/ipv4.txt
 
-https://bestcf.pages.dev/domain/mini.txt
+# MJZ优选
+https://cf.junzhen.qzz.io/best_ips_bj.txt
 
-https://bestcf.pages.dev/s5gy/tw.txt
+#天诚全量版
+https://bestcf.pages.dev/tiancheng/all.txt
+
+#天诚mini版
+#https://bestcf.pages.dev/domain/mini.txt
+
+#天诚台湾
+#https://bestcf.pages.dev/s5gy/tw.txt
 
 
 
