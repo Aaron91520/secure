@@ -48,7 +48,7 @@ https://raw.githubusercontent.com/Aaron91520/secure/refs/heads/qx/CM_cf-for-qx.t
 #https://bestcf.pages.dev/tiancheng/sg.txt
 
 #天诚台湾
-#https://bestcf.pages.dev/s5gy/tw.txt
+https://bestcf.pages.dev/s5gy/tw.txt
 
 
 
